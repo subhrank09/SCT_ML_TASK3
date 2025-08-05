@@ -1,0 +1,2 @@
+Upload Image (Cat or Dog),Prediction,timestamp
+.gradio\flagged\Upload Image Cat or Dog\f0c0e008136fc70cd4ef\dog.10001.jpg,"{""label"": ""Cat"", ""confidences"": [{""label"": ""Cat"", ""confidence"": 0.6113911502102857}, {""label"": ""Dog"", ""confidence"": 0.3886088497897144}]}",2025-08-04 21:31:39.595996
